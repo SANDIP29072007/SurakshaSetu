@@ -1,0 +1,19 @@
+{
+  "name": "surakshasetu",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev --workspace=@surakshasetu/api\" \"npm run dev --workspace=@surakshasetu/web\"",
+    "start": "concurrently -n api,web -c yellow,cyan \"npm run start --workspace=@surakshasetu/api\" \"npm run start --workspace=@surakshasetu/web\"",
+    "build": "npm run build --workspace=@surakshasetu/shared && npm run build --workspace=@surakshasetu/api && npm run build --workspace=@surakshasetu/web",
+    "test": "npm run test --workspace=@surakshasetu/shared && npm run test --workspace=@surakshasetu/api && npm run test --workspace=@surakshasetu/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
+

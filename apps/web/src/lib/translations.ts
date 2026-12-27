@@ -1,0 +1,135 @@
+import type { Lang } from './language';
+
+/**
+ * Shared UI label translations across Customer, Agent, Operations, and Admin portals.
+ * Keys match the exact English string used in components.
+ */
+export const EXTRA_TRANSLATIONS: Record<string, Record<Lang, string>> = {
+  // Customer Dashboard
+  'Welcome Back,': { hi: 'वापसी पर स्वागत है,', gu: 'ફરી સ્વાગત છે,', bho: 'फेर से स्वागत बा,', en: 'Welcome Back,' },
+  "Your family's protection is our priority": { hi: 'आपके परिवार की सुरक्षा हमारी प्राथमिकता है', gu: 'તમારા પરિવારની સુરક્ષા અમારી પ્રાથમિકતા છે', bho: 'रउआ परिवार के सुरक्षा हमर प्राथमिकता बा', en: "Your family's protection is our priority" },
+  'Together for': { hi: 'साथ मिलकर', gu: 'સાથે મળીને', bho: 'साथ मिलके', en: 'Together for' },
+  'a Secure Tomorrow': { hi: 'एक सुरक्षित कल के लिए', gu: 'એક સુરક્ષિત આવતીકાલ માટે', bho: 'एक सुरक्षित कल खातिर', en: 'a Secure Tomorrow' },
+  'Total Active Coverage': { hi: 'कुल सक्रिय कवर', gu: 'કુલ સક્રિય કવર', bho: 'कुल सक्रिय कवर', en: 'Total Active Coverage' },
+  'Policy Health Score': { hi: 'पॉलिसी हेल्थ स्कोर', gu: 'પૉલિસી હેલ્થ સ્કોર', bho: 'पॉलिसी हेल्थ स्कोर', en: 'Policy Health Score' },
+  'Next Premium Due': { hi: 'अगला प्रीमियम देय', gu: 'આગામી પ્રીમિયમ દેય', bho: 'अगिला प्रीमियम देय', en: 'Next Premium Due' },
+  'Family Protection': { hi: 'परिवार सुरक्षा', gu: 'પરિવાર સુરક્ષા', bho: 'परिवार सुरक्षा', en: 'Family Protection' },
+  'Secure for': { hi: 'सुरक्षित', gu: 'સુરક્ષિત', bho: 'सुरक्षित', en: 'Secure for' },
+  'Your Loved Ones': { hi: 'आपके अपनों के लिए', gu: 'તમારા પ્રિયજનો માટે', bho: 'रउआ अपनों खातिर', en: 'Your Loved Ones' },
+  'View All Policies': { hi: 'सभी पॉलिसियाँ देखें', gu: 'બધી પૉલિસીઓ જુઓ', bho: 'सब पॉलिसी देखीं', en: 'View All Policies' },
+  'Claim Status': { hi: 'क्लेम स्थिति', gu: 'ક્લેમ સ્થિતિ', bho: 'क्लेम स्थिति', en: 'Claim Status' },
+  'Track Claim': { hi: 'क्लेम ट्रैक करें', gu: 'ક્લેમ ટ્રૅક કરો', bho: 'क्लेम ट्रैक करीं', en: 'Track Claim' },
+  'Latest Update': { hi: 'ताज़ा अपडेट', gu: 'તાજું અપડેટ', bho: 'ताज़ा अपडेट', en: 'Latest Update' },
+  'Claim Reference No.': { hi: 'क्लेम संदर्भ सं.', gu: 'ક્લેમ સંદર્ભ નં.', bho: 'क्लेम संदर्भ सं.', en: 'Claim Reference No.' },
+  'Ask SurakshaSetu': { hi: 'SurakshaSetu से पूछें', gu: 'SurakshaSetu ને પૂછો', bho: 'SurakshaSetu से पूछीं', en: 'Ask SurakshaSetu' },
+  'Your AI Insurance Saathi': { hi: 'आपका AI बीमा साथी', gu: 'તમારો AI વીમા સાથી', bho: 'रउआ AI बीमा साथी', en: 'Your AI Insurance Saathi' },
+  'Explore More Insurance Options': { hi: 'और बीमा विकल्प देखें', gu: 'વધુ વીમા વિકલ્પો જુઓ', bho: 'अउर बीमा विकल्प देखीं', en: 'Explore More Insurance Options' },
+  'Sum Assured': { hi: 'बीमा राशि', gu: 'વીમા રકમ', bho: 'बीमा राशि', en: 'Sum Assured' },
+  Premium: { hi: 'प्रीमियम', gu: 'પ્રીમિયમ', bho: 'प्रीमियम', en: 'Premium' },
+  'Next Due': { hi: 'अगली देय तिथि', gu: 'આગામી તારીખ', bho: 'अगिला देय तारीख', en: 'Next Due' },
+  Active: { hi: 'सक्रिय', gu: 'સક્રિય', bho: 'सक्रिय', en: 'Active' },
+  'Grace Period': { hi: 'ग्रेस पीरियड', gu: 'ગ્રેસ પિરિયડ', bho: 'ग्रेस पीरियड', en: 'Grace Period' },
+  Submitted: { hi: 'दर्ज हुआ', gu: 'સબમિટ થયું', bho: 'दर्ज भइल', en: 'Submitted' },
+  'Under Review': { hi: 'समीक्षा में', gu: 'સમીક્ષા હેઠળ', bho: 'समीक्षा में', en: 'Under Review' },
+  'Additional Info': { hi: 'अतिरिक्त जानकारी', gu: 'વધારાની માહિતી', bho: 'अतिरिक्त जानकारी', en: 'Additional Info' },
+  Settled: { hi: 'निपटाया गया', gu: 'પતાવટ થઈ', bho: 'निपटावल गइल', en: 'Settled' },
+  'or Type a Message...': { hi: 'या संदेश लिखें...', gu: 'અથવા સંદેશ લખો...', bho: 'भा संदेश लिखीं...', en: 'or Type a Message...' },
+
+  // My Policies
+  'Your active policies and protection details at one place': { hi: 'आपकी सक्रिय पॉलिसियाँ और सुरक्षा विवरण एक ही जगह', gu: 'તમારી સક્રિય પૉલિસીઓ અને સુરક્ષા વિગતો એક જ જગ્યાએ', bho: 'रउआ सक्रिय पॉलिसी आ सुरक्षा विवरण एकही जगह', en: 'Your active policies and protection details at one place' },
+  'Total Coverage': { hi: 'कुल कवर', gu: 'કુલ કવર', bho: 'कुल कवर', en: 'Total Coverage' },
+  'Family Protected': { hi: 'सुरक्षित परिवार', gu: 'સુરક્ષિત પરિવાર', bho: 'सुरक्षित परिवार', en: 'Family Protected' },
+  '4 Members': { hi: '4 सदस्य', gu: '4 સભ્યો', bho: '4 सदस्य', en: '4 Members' },
+  'Policy Term': { hi: 'पॉलिसी अवधि', gu: 'પૉલિસી મુદત', bho: 'पॉलिसी अवधि', en: 'Policy Term' },
+  'Next Due Date': { hi: 'अगली देय तिथि', gu: 'આગામી દેય તારીખ', bho: 'अगिला देय तारीख', en: 'Next Due Date' },
+  'Make Payment': { hi: 'भुगतान करें', gu: 'ચુકવણી કરો', bho: 'भुगतान करीं', en: 'Make Payment' },
+  'View Policy': { hi: 'पॉलिसी देखें', gu: 'પૉલિસી જુઓ', bho: 'पॉलिसी देखीं', en: 'View Policy' },
+  'Download PDF': { hi: 'PDF डाउनलोड करें', gu: 'PDF ડાઉનલોડ કરો', bho: 'PDF डाउनलोड करीं', en: 'Download PDF' },
+  'Quick Actions': { hi: 'त्वरित कार्य', gu: 'ઝડપી ક્રિયાઓ', bho: 'जल्दी काम', en: 'Quick Actions' },
+  'Important Reminders': { hi: 'महत्वपूर्ण रिमाइंडर', gu: 'મહત્વપૂર્ણ રિમાઇન્ડર', bho: 'जरूरी रिमाइंडर', en: 'Important Reminders' },
+  'View All': { hi: 'सभी देखें', gu: 'બધું જુઓ', bho: 'सब देखीं', en: 'View All' },
+  'Need Help?': { hi: 'मदद चाहिए?', gu: 'મદદ જોઈએ છે?', bho: 'मदद चाहीं?', en: 'Need Help?' },
+  'Talk to our AI Assistant': { hi: 'हमारे AI सहायक से बात करें', gu: 'અમારા AI સહાયક સાથે વાત કરો', bho: 'हमर AI सहायक से बात करीं', en: 'Talk to our AI Assistant' },
+  'Chat Now': { hi: 'अभी चैट करें', gu: 'હવે ચૅટ કરો', bho: 'अभी चैट करीं', en: 'Chat Now' },
+
+  // Explore Insurance
+  'Find the right educational plan illustration for your family and budget.': { hi: 'अपने परिवार और बजट के अनुसार सही शैक्षिक बीमा प्लान उदाहरण खोजें।', gu: 'તમારા પરિવાર અને બજેટ મુજબ યોગ્ય શૈક્ષણિક પ્લાન ઉદાહરણ શોધો.', bho: 'अपन परिवार आ बजट के हिसाब से सही शैक्षिक प्लान उदाहरण खोजीं।', en: 'Find the right educational plan illustration for your family and budget.' },
+  'Your Budget': { hi: 'आपका बजट', gu: 'તમારું બજેટ', bho: 'रउआ बजट', en: 'Your Budget' },
+  'Life Insurance': { hi: 'जीवन बीमा', gu: 'જીવન વીમો', bho: 'जीवन बीमा', en: 'Life Insurance' },
+  'Term Insurance': { hi: 'टर्म बीमा', gu: 'ટર્મ વીમો', bho: 'टर्म बीमा', en: 'Term Insurance' },
+  'Micro Insurance': { hi: 'माइक्रो बीमा', gu: 'માઇક્રો વીમો', bho: 'माइक्रो बीमा', en: 'Micro Insurance' },
+  'Accident Riders': { hi: 'दुर्घटना राइडर', gu: 'અકસ્માત રાઇડર', bho: 'दुर्घटना राइडर', en: 'Accident Riders' },
+  'View Details': { hi: 'विवरण देखें', gu: 'વિગતો જુઓ', bho: 'विवरण देखीं', en: 'View Details' },
+  'Within budget': { hi: 'बजट के भीतर', gu: 'બજેટમાં', bho: 'बजट के भीतर', en: 'Within budget' },
+  'Above budget': { hi: 'बजट से अधिक', gu: 'બજેટથી વધુ', bho: 'बजट से ज़्यादा', en: 'Above budget' },
+
+  // Verify Agent
+  'Verify Agent Before You Pay': { hi: 'भुगतान से पहले एजेंट को जाँचें', gu: 'ચુકવણી પહેલાં એજન્ટ ચકાસો', bho: 'भुगतान से पहिले एजेंट जाँचीं', en: 'Verify Agent Before You Pay' },
+  'Check any agent ID or QR token against the live server registry — never trust screenshots alone.': { hi: 'किसी भी एजेंट ID या QR टोकन को लाइव सर्वर रजिस्ट्री से जाँचें — केवल स्क्रीनशॉट पर भरोसा न करें।', gu: 'કોઈપણ એજન્ટ ID અથવા QR ટોકનને લાઇવ સર્વર રજિસ્ટ્રીથી ચકાસો — ફક્ત સ્ક્રીનશૉટ પર ભરોસો ન કરો.', bho: 'कवनो एजेंट ID भा QR टोकन के लाइव सर्वर से जाँचीं — खाली स्क्रीनशॉट पर भरोसा ना करीं।', en: 'Check any agent ID or QR token against the live server registry — never trust screenshots alone.' },
+  'Verify on Server': { hi: 'सर्वर पर जाँचें', gu: 'સર્વર પર ચકાસો', bho: 'सर्वर पर जाँचीं', en: 'Verify on Server' },
+  '3-Step Fraud Shield Checklist': { hi: '3-चरणीय फ्रॉड शील्ड जाँच सूची', gu: '3-પગલાંની ફ્રૉડ શીલ્ડ સૂચિ', bho: '3-चरण फ्रॉड शील्ड सूची', en: '3-Step Fraud Shield Checklist' },
+  'Report Suspicious Activity': { hi: 'संदिग्ध गतिविधि की रिपोर्ट करें', gu: 'શંકાસ્પદ પ્રવૃત્તિની જાણ કરો', bho: 'संदिग्ध गतिविधि के रिपोर्ट करीं', en: 'Report Suspicious Activity' },
+  'Submit Fraud Report': { hi: 'फ्रॉड रिपोर्ट भेजें', gu: 'ફ્રૉડ રિપોર્ટ મોકલો', bho: 'फ्रॉड रिपोर्ट भेजीं', en: 'Submit Fraud Report' },
+
+  // Premium Payments
+  'Sandbox Payment Center': { hi: 'सैंडबॉक्स भुगतान केंद्र', gu: 'સૅન્ડબૉક્સ ચુકવણી કેન્દ્ર', bho: 'सैंडबॉक्स भुगतान केंद्र', en: 'Sandbox Payment Center' },
+  'Stay ahead of due dates, clear grace-period premiums, and track sandbox receipts in one place.': { hi: 'देय तिथियों से आगे रहें, ग्रेस-पीरियड प्रीमियम चुकाएँ और सैंडबॉक्स रसीदें ट्रैक करें।', gu: 'દેય તારીખો પહેલાં ચુકવણી કરો અને સૅન્ડબૉક્સ રસીદો ટ્રૅક કરો.', bho: 'देय तारीख से पहिले भुगतान करीं आ सैंडबॉक्स रसीद ट्रैक करीं।', en: 'Stay ahead of due dates, clear grace-period premiums, and track sandbox receipts in one place.' },
+  'Total Monthly Premium': { hi: 'कुल मासिक प्रीमियम', gu: 'કુલ માસિક પ્રીમિયમ', bho: 'कुल मासिक प्रीमियम', en: 'Total Monthly Premium' },
+  'Due Soon / Grace Period': { hi: 'शीघ्र देय / ग्रेस पीरियड', gu: 'ટૂંક સમયમાં દેય / ગ્રેસ', bho: 'जल्दी देय / ग्रेस', en: 'Due Soon / Grace Period' },
+  'Next Scheduled Due': { hi: 'अगली निर्धारित देय तिथि', gu: 'આગામી નિર્ધારિત તારીખ', bho: 'अगिला तय देय तारीख', en: 'Next Scheduled Due' },
+  'Policy Payment Schedule': { hi: 'पॉलिसी भुगतान अनुसूची', gu: 'પૉલિસી ચુકવણી સમયપત્રક', bho: 'पॉलिसी भुगतान अनुसूची', en: 'Policy Payment Schedule' },
+  'Pay Now': { hi: 'अभी भुगतान करें', gu: 'હવે ચુકવો', bho: 'अभी भुगतान करीं', en: 'Pay Now' },
+  'Sandbox Payment History & Receipts': { hi: 'सैंडबॉक्स भुगतान इतिहास और रसीदें', gu: 'સૅન્ડબૉક્સ ચુકવણી ઇતિહાસ અને રસીદો', bho: 'सैंडबॉक्स भुगतान इतिहास आ रसीद', en: 'Sandbox Payment History & Receipts' },
+
+  // Policy Health
+  'Average Health Score': { hi: 'औसत हेल्थ स्कोर', gu: 'સરેરાશ હેલ્થ સ્કોર', bho: 'औसत हेल्थ स्कोर', en: 'Average Health Score' },
+  'Healthy Policies': { hi: 'स्वस्थ पॉलिसियाँ', gu: 'સ્વસ્થ પૉલિસીઓ', bho: 'स्वस्थ पॉलिसी', en: 'Healthy Policies' },
+  'Attention / At Risk': { hi: 'ध्यान दें / जोखिम में', gu: 'ધ્યાન આપો / જોખમમાં', bho: 'ध्यान दीं / जोखिम में', en: 'Attention / At Risk' },
+  'Pay Sandbox Premium': { hi: 'सैंडबॉक्स प्रीमियम चुकाएँ', gu: 'સૅન્ડબૉક્સ પ્રીમિયમ ચુકવો', bho: 'सैंडबॉक्स प्रीमियम भरीं', en: 'Pay Sandbox Premium' },
+  'Payment Schedule': { hi: 'भुगतान अनुसूची', gu: 'ચુકવણી સમયપત્રક', bho: 'भुगतान अनुसूची', en: 'Payment Schedule' },
+
+  // Claims
+  'Start & Track a Claim': { hi: 'क्लेम शुरू और ट्रैक करें', gu: 'ક્લેમ શરૂ અને ટ્રૅક કરો', bho: 'क्लेम शुरू आ ट्रैक करीं', en: 'Start & Track a Claim' },
+  'Claim in One Photo': { hi: '1 फोटो में क्लेम', gu: '1 ફોટોમાં ક્લેમ', bho: '1 फोटो में क्लेम', en: 'Claim in One Photo' },
+  'Upload a death certificate photo to pre-fill details with OCR, verify them yourself, and follow every step clearly.': { hi: 'OCR से विवरण भरने के लिए मृत्यु प्रमाणपत्र की फोटो अपलोड करें, स्वयं सत्यापित करें और हर चरण देखें।', gu: 'OCR થી વિગતો ભરવા મૃત્યુ પ્રમાણપત્રનો ફોટો અપલોડ કરો, જાતે ચકાસો અને દરેક પગલું જુઓ.', bho: 'OCR से जानकारी भरे खातिर मृत्यु प्रमाणपत्र के फोटो अपलोड करीं, अपने जाँचीं आ हर चरण देखीं।', en: 'Upload a death certificate photo to pre-fill details with OCR, verify them yourself, and follow every step clearly.' },
+  'Run OCR Extraction': { hi: 'OCR निष्कर्षण चलाएँ', gu: 'OCR એક્સટ્રેક્શન ચલાવો', bho: 'OCR जांच चलाईं', en: 'Run OCR Extraction' },
+  'Documents Checklist': { hi: 'दस्तावेज़ सूची', gu: 'દસ્તાવેજ સૂચિ', bho: 'कागज़ात सूची', en: 'Documents Checklist' },
+  'Claim Tracking Timeline': { hi: 'क्लेम ट्रैकिंग टाइमलाइन', gu: 'ક્લેમ ટ્રૅકિંગ ટાઇમલાઇન', bho: 'क्लेम ट्रैकिंग टाइमलाइन', en: 'Claim Tracking Timeline' },
+
+  // Notifications
+  'Alerts & Reminders': { hi: 'अलर्ट और रिमाइंडर', gu: 'ચેતવણીઓ અને રિમાઇન્ડર', bho: 'अलर्ट आ रिमाइंडर', en: 'Alerts & Reminders' },
+  'Unread Alerts': { hi: 'अपठित अलर्ट', gu: 'ન વાંચેલી ચેતવણીઓ', bho: 'ना पढ़ल अलर्ट', en: 'Unread Alerts' },
+  'Action Required': { hi: 'कार्रवाई आवश्यक', gu: 'પગલાં જરૂરી', bho: 'कार्रवाई जरूरी', en: 'Action Required' },
+  'Via WhatsApp': { hi: 'WhatsApp के माध्यम से', gu: 'WhatsApp દ્વારા', bho: 'WhatsApp से', en: 'Via WhatsApp' },
+  'Mark all read': { hi: 'सभी पढ़ा हुआ चिह्नित करें', gu: 'બધું વંચાયેલું કરો', bho: 'सब पढ़ल चिह्नित करीं', en: 'Mark all read' },
+
+  // Agent & Admin
+  'Agent Fraud Shield': { hi: 'एजेंट फ्रॉड शील्ड', gu: 'એજન્ટ ફ્રૉડ શીલ્ડ', bho: 'एजेंट फ्रॉड शील्ड', en: 'Agent Fraud Shield' },
+  'Scan QR Code': { hi: 'QR कोड स्कैन करें', gu: 'QR કોડ સ્કેન કરો', bho: 'QR कोड स्कैन करीं', en: 'Scan QR Code' },
+  'Enter Agent ID': { hi: 'एजेंट ID दर्ज करें', gu: 'એજન્ટ ID દાખલ કરો', bho: 'एजेंट ID डालीं', en: 'Enter Agent ID' },
+  'Authorized Customers': { hi: 'अधिकृत ग्राहक', gu: 'અધિકૃત ગ્રાહકો', bho: 'अधिकृत ग्राहक', en: 'Authorized Customers' },
+  'Admin Dashboard': { hi: 'एडमिन डैशबोर्ड', gu: 'એડમિન ડૅશબોર્ડ', bho: 'एडमिन डैशबोर्ड', en: 'Admin Dashboard' },
+  'Monitor, manage and grow the SurakshaSetu ecosystem': { hi: 'SurakshaSetu इकोसिस्टम की निगरानी और प्रबंधन करें', gu: 'SurakshaSetu ઇકોસિસ્ટમનું નિરીક્ષણ અને સંચાલન કરો', bho: 'SurakshaSetu इकोसिस्टम के देखभाल आ प्रबंधन करीं', en: 'Monitor, manage and grow the SurakshaSetu ecosystem' },
+  'Simulated Analytics': { hi: 'सिम्युलेटेड विश्लेषण', gu: 'સિમ્યુલેટેડ વિશ્લેષણ', bho: 'सिम्युलेटेड विश्लेषण', en: 'Simulated Analytics' },
+  'Registered Customers': { hi: 'पंजीकृत ग्राहक', gu: 'નોંધાયેલા ગ્રાહકો', bho: 'पंजीकृत ग्राहक', en: 'Registered Customers' },
+  'Policies Monitored': { hi: 'निगरानी में पॉलिसियाँ', gu: 'દેખરેખ હેઠળ પૉલિસીઓ', bho: 'निगरानी में पॉलिसी', en: 'Policies Monitored' },
+  'Claims Initiated': { hi: 'शुरू किए गए क्लेम', gu: 'શરૂ થયેલા ક્લેમ', bho: 'शुरू भइल क्लेम', en: 'Claims Initiated' },
+  'Verified Agents': { hi: 'सत्यापित एजेंट', gu: 'ચકાસાયેલ એજન્ટો', bho: 'सत्यापित एजेंट', en: 'Verified Agents' },
+  'Growth Overview (Simulated)': { hi: 'विकास अवलोकन (सिम्युलेटेड)', gu: 'વિકાસ ઝાંખી (સિમ્યુલેટેડ)', bho: 'विकास अवलोकन (सिम्युलेटेड)', en: 'Growth Overview (Simulated)' },
+  'Language Distribution': { hi: 'भाषा वितरण', gu: 'ભાષા વિતરણ', bho: 'भाषा वितरण', en: 'Language Distribution' },
+  'Recent Audit Logs': { hi: 'हालिया ऑडिट लॉग्स', gu: 'તાજેતરના ઑડિટ લૉગ્સ', bho: 'हाल के ऑडिट लॉग्स', en: 'Recent Audit Logs' },
+  'Top Regions (Simulated)': { hi: 'शीर्ष क्षेत्र (सिम्युलेटेड)', gu: 'ટોચના વિસ્તારો (સિમ્યુલેટેડ)', bho: 'शीर्ष क्षेत्र (सिम्युलेटेड)', en: 'Top Regions (Simulated)' },
+  'This Month': { hi: 'इस महीने', gu: 'આ મહિને', bho: 'ई महीना', en: 'This Month' },
+  'Last Month': { hi: 'पिछले महीने', gu: 'ગયા મહિને', bho: 'पिछला महीना', en: 'Last Month' },
+  'This Year': { hi: 'इस वर्ष', gu: 'આ વર્ષે', bho: 'ई साल', en: 'This Year' },
+  'Agent Management': { hi: 'एजेंट प्रबंधन', gu: 'એજન્ટ સંચાલન', bho: 'एजेंट प्रबंधन', en: 'Agent Management' },
+  Approve: { hi: 'मंज़ूर करें', gu: 'મંજૂર કરો', bho: 'मंज़ूर करीं', en: 'Approve' },
+  Suspend: { hi: 'निलंबित करें', gu: 'સસ્પેન્ડ કરો', bho: 'निलंबित करीं', en: 'Suspend' },
+  Revoke: { hi: 'रद्द करें', gu: 'રદ કરો', bho: 'रद्द करीं', en: 'Revoke' },
+  'Export CSV': { hi: 'CSV निर्यात करें', gu: 'CSV નિકાસ કરો', bho: 'CSV डाउनलोड करीं', en: 'Export CSV' },
+  'Claims Document Review Queue': { hi: 'क्लेम दस्तावेज़ समीक्षा कतार', gu: 'ક્લેમ દસ્તાવેજ સમીક્ષા કતાર', bho: 'क्लेम कागज़ात समीक्षा कतार', en: 'Claims Document Review Queue' },
+  'Approve (Human)': { hi: 'मंज़ूर करें (मानव)', gu: 'મંજૂર કરો (માનવ)', bho: 'मंज़ूर करीं (मानव)', en: 'Approve (Human)' },
+  'Request info': { hi: 'जानकारी माँगें', gu: 'માહિતી માગો', bho: 'जानकारी माँगीं', en: 'Request info' },
+  Reject: { hi: 'अस्वीकार करें', gu: 'નકારો', bho: 'अस्वीकार करीं', en: 'Reject' },
+};
+
